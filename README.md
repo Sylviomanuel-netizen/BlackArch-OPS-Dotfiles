@@ -2,11 +2,15 @@
 
 <h1 align="center">BlackArch OPS Dotfiles</h1>
 
+<p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
+
 <p align="center">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
-  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-171717?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=E82127">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-101015?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
   <img alt="XFCE" src="https://img.shields.io/badge/XFCE-101015?style=for-the-badge&amp;logo=xfce&amp;logoColor=E82127">
   <img alt="Ghostty" src="https://img.shields.io/badge/Ghostty-101015?style=for-the-badge&amp;logo=ghostty&amp;logoColor=E82127">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-101015?style=for-the-badge&amp;logo=gnubash&amp;logoColor=E82127">
+  <img alt="tmux" src="https://img.shields.io/badge/tmux-101015?style=for-the-badge&amp;logo=tmux&amp;logoColor=E82127">
 </p>
 
 Terminal appearance profiles recovered from the BLACKARCH OPS ThinkPad.
@@ -29,3 +33,8 @@ To preview tmux independently from the checkout, run `tmux -L ops-dotfiles-previ
 ## XFCE theme names
 
 The ThinkPad reported `BlackArch-Obsidian-Red` for its GTK theme and `BlackArch-Matte` for xfwm4 window decorations. Their theme files have not been recovered for publication.
+
+
+## BLACKARCH OPS portfolio
+
+[Main profile](https://github.com/Sylviomanuel-netizen) · [BlackArch-Android](https://github.com/Sylviomanuel-netizen/BlackArch-Android) · [RestlessOS-Moto-G-2025](https://github.com/Sylviomanuel-netizen/RestlessOS-Moto-G-2025) · [GrapheneOS-Installation-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Installation-Guide) · [GrapheneOS-Privacy-Guide](https://github.com/Sylviomanuel-netizen/GrapheneOS-Privacy-Guide.)
