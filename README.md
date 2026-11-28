@@ -1,6 +1,13 @@
 ![BlackArch OPS Dotfiles Repository banner](<BlackArch OPS Dotfiles Repository.png>)
 
-# BlackArch OPS Dotfiles
+<h1 align="center">BlackArch OPS Dotfiles</h1>
+
+<p align="center">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-101015?style=for-the-badge&amp;logo=linux&amp;logoColor=white">
+  <img alt="BlackArch" src="https://img.shields.io/badge/BlackArch-171717?style=for-the-badge&amp;logo=archlinux&amp;logoColor=E82127">
+  <img alt="XFCE" src="https://img.shields.io/badge/XFCE-101015?style=for-the-badge&amp;logo=xfce&amp;logoColor=E82127">
+  <img alt="Ghostty" src="https://img.shields.io/badge/Ghostty-101015?style=for-the-badge&amp;logo=ghostty&amp;logoColor=E82127">
+</p>
 
 Terminal appearance profiles recovered from the BLACKARCH OPS ThinkPad.
 
