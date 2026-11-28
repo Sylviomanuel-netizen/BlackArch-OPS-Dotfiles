@@ -13,7 +13,22 @@
   <img alt="tmux" src="https://img.shields.io/badge/tmux-101015?style=for-the-badge&amp;logo=tmux&amp;logoColor=E82127">
 </p>
 
+[Español](README.es.md) · [GitHub profile](https://github.com/Sylviomanuel-netizen)
+
 Terminal appearance profiles recovered from the BLACKARCH OPS ThinkPad.
+
+> **PRESERVATION FIRST:** These are reference configurations. Review and merge only the settings you need. Do not overwrite your live dotfiles, active terminal sessions or desktop theme files.
+
+## Configuration map
+
+| **MODULE** | **FILE** | **PURPOSE** |
+|:---|:---|:---|
+| **01 / Ghostty** | [`ghostty/config`](ghostty/config) | Terminal color and opacity profile |
+| **02 / XFCE Terminal** | [`xfce4/terminal/terminalrc`](xfce4/terminal/terminalrc) | Terminal palette and font settings |
+| **03 / Bash** | [`bash/prompt.sh`](bash/prompt.sh) | Interactive BLACKARCH OPS prompt |
+| **04 / tmux** | [`tmux/appearance.conf`](tmux/appearance.conf) | Pane borders and status-bar appearance |
+
+
 
 | Profile | Live configuration | Appearance |
 |---|---|---|
