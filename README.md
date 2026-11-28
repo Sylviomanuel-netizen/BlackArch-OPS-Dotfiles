@@ -1,3 +1,5 @@
+![BlackArch OPS Dotfiles Repository banner](<BlackArch OPS Dotfiles Repository.png>)
+
 # BlackArch OPS Dotfiles
 
 Terminal appearance profiles recovered from the BLACKARCH OPS ThinkPad.
