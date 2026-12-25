@@ -32,10 +32,6 @@ Configuraciones de apariencia del escritorio y la terminal recuperadas del Think
 |:---:|:---:|:---:|
 | ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland skull workspace](screenshots/hyprland-skull-workspace.png) | ![Hyprland escritorio](screenshots/hyprland-desktop.jpg) |
 
-| XFCE — terminal | XFCE — panel y cava |
-|:---:|:---:|
-| ![XFCE terminal](screenshots/xfce-terminal.png) | ![XFCE espacio de trabajo](screenshots/xfce-workspace.png) |
-
 ## Mapa de configuraciones
 
 | **MÓDULO** | **ARCHIVO** | **FUNCIÓN** |
