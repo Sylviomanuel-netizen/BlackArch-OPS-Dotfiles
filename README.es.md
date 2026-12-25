@@ -28,9 +28,9 @@ Configuraciones de apariencia del escritorio y la terminal recuperadas del Think
 
 ## Capturas de pantalla
 
-| Hyprland — Cyberpunk Yellow | Hyprland — cuadrícula de escritorio |
-|:---:|:---:|
-| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland escritorio](screenshots/hyprland-desktop.jpg) |
+| Hyprland — Cyberpunk Yellow | Hyprland — espacio skull | Hyprland — cuadrícula de escritorio |
+|:---:|:---:|:---:|
+| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland skull workspace](screenshots/hyprland-skull-workspace.png) | ![Hyprland escritorio](screenshots/hyprland-desktop.jpg) |
 
 | XFCE — terminal | XFCE — panel y cava |
 |:---:|:---:|

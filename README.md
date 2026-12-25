@@ -28,9 +28,9 @@ Terminal and desktop appearance profiles recovered from the BLACKARCH OPS ThinkP
 
 ## Screenshots
 
-| Hyprland — Cyberpunk Yellow | Hyprland — desktop grid |
-|:---:|:---:|
-| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland desktop](screenshots/hyprland-desktop.jpg) |
+| Hyprland — Cyberpunk Yellow | Hyprland — skull workspace | Hyprland — desktop grid |
+|:---:|:---:|:---:|
+| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland skull workspace](screenshots/hyprland-skull-workspace.png) | ![Hyprland desktop](screenshots/hyprland-desktop.jpg) |
 
 | XFCE — terminal workspace | XFCE — panel and cava |
 |:---:|:---:|
