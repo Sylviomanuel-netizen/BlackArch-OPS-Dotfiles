@@ -1,0 +1,59 @@
+/* -----------------------------------------------------
+ * Cyberpunk Yellow — black / yellow / red
+ * ----------------------------------------------------- */
+@import '../../../../../.config/waybar/colors.css';
+
+@define-color background #0a0a0a;
+@define-color surface #0a0a0a;
+@define-color on_surface #fce300;
+@define-color on_background #fce300;
+@define-color primary #fce300;
+@define-color on_primary #0a0a0a;
+@define-color primary_container #3a3300;
+@define-color on_primary_container #fce300;
+@define-color primary_fixed #fce300;
+@define-color on_primary_fixed #1a1700;
+@define-color secondary #ff2a2a;
+@define-color tertiary #ff2a2a;
+@define-color on_tertiary #0a0a0a;
+@define-color error #ff2a2a;
+@define-color on_error #0a0a0a;
+@define-color icon_color #fce300;
+@define-color border_color #fce300;
+
+@import '../style.css';
+
+/* ---- red accent touches ---- */
+#workspaces button.active {
+    background: #fce300;
+    color: #0a0a0a;
+    border-color: #ff2a2a;
+    box-shadow: 0 0 6px rgba(255, 42, 42, 0.55);
+}
+
+#workspaces button:hover {
+    border-color: #ff2a2a;
+}
+
+#clock:hover,
+#custom-appmenu:hover,
+#custom-updates:hover,
+#pulseaudio:hover,
+#network:hover,
+#bluetooth:hover,
+#backlight:hover {
+    border-color: #ff2a2a;
+}
+
+#custom-exit:hover {
+    color: #ff2a2a;
+}
+
+tooltip {
+    background-color: #0a0a0a;
+    border: 2px solid #ff2a2a;
+}
+
+tooltip label {
+    color: #fce300;
+}

@@ -1,0 +1,22 @@
+/* Cyberpunk Yellow / Black / Red palette */
+@define-color background #0a0a0a;
+@define-color surface #0a0a0a;
+@define-color surface_container #111111;
+@define-color surface_container_low #0d0d0d;
+@define-color surface_container_high #1a1a1a;
+@define-color on_surface #fce300;
+@define-color on_background #fce300;
+@define-color primary #fce300;
+@define-color on_primary #0a0a0a;
+@define-color primary_container #3a3300;
+@define-color primary_fixed #fce300;
+@define-color on_primary_fixed #1a1700;
+@define-color secondary #ff2a2a;
+@define-color tertiary #ff2a2a;
+@define-color on_tertiary #0a0a0a;
+@define-color error #ff2a2a;
+@define-color on_error #0a0a0a;
+@define-color inverse_primary #ff2a2a;
+@define-color inverse_surface #fce300;
+@define-color crust #ff2a2a;
+@define-color hover #2a2a00;
