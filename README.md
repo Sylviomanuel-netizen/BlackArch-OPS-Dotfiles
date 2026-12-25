@@ -32,6 +32,10 @@ Terminal and desktop appearance profiles recovered from the BLACKARCH OPS ThinkP
 |:---:|:---:|:---:|
 | ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland skull workspace](screenshots/hyprland-skull-workspace.png) | ![Hyprland desktop](screenshots/hyprland-desktop.jpg) |
 
+| Hyprland — SOL ORIGINS desktop | Hyprland — BLACKARCH OPS banner terminal |
+|:---:|:---:|
+| ![Hyprland SOL ORIGINS desktop](screenshots/hyprland-sol-origins-browser.jpg) | ![Hyprland skull banner terminal](screenshots/hyprland-skull-banner.jpg) |
+
 ## Configuration map
 
 | **MODULE** | **FILE** | **PURPOSE** |

@@ -32,6 +32,10 @@ Configuraciones de apariencia del escritorio y la terminal recuperadas del Think
 |:---:|:---:|:---:|
 | ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland skull workspace](screenshots/hyprland-skull-workspace.png) | ![Hyprland escritorio](screenshots/hyprland-desktop.jpg) |
 
+| Hyprland — escritorio SOL ORIGINS | Hyprland — terminal con banner BLACKARCH OPS |
+|:---:|:---:|
+| ![Hyprland escritorio SOL ORIGINS](screenshots/hyprland-sol-origins-browser.jpg) | ![Hyprland terminal con banner](screenshots/hyprland-skull-banner.jpg) |
+
 ## Mapa de configuraciones
 
 | **MÓDULO** | **ARCHIVO** | **FUNCIÓN** |
