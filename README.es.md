@@ -26,6 +26,16 @@ Configuraciones de apariencia del escritorio y la terminal recuperadas del Think
 
 > **PRIMERO LA PRESERVACIÓN:** Revisa y combina únicamente los ajustes que necesites. No sobrescribas tus configuraciones actuales ni interrumpas sesiones o escritorios activos.
 
+## Capturas de pantalla
+
+| Hyprland — Cyberpunk Yellow | Hyprland — cuadrícula de escritorio |
+|:---:|:---:|
+| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland escritorio](screenshots/hyprland-desktop.jpg) |
+
+| XFCE — terminal | XFCE — panel y cava |
+|:---:|:---:|
+| ![XFCE terminal](screenshots/xfce-terminal.png) | ![XFCE espacio de trabajo](screenshots/xfce-workspace.png) |
+
 ## Mapa de configuraciones
 
 | **MÓDULO** | **ARCHIVO** | **FUNCIÓN** |

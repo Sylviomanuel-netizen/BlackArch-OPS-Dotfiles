@@ -26,6 +26,16 @@ Terminal and desktop appearance profiles recovered from the BLACKARCH OPS ThinkP
 
 > **PRESERVATION FIRST:** These are reference configurations. Review and merge only the settings you need. Do not overwrite your live dotfiles, active terminal sessions or desktop theme files.
 
+## Screenshots
+
+| Hyprland — Cyberpunk Yellow | Hyprland — desktop grid |
+|:---:|:---:|
+| ![Hyprland Cyberpunk Yellow](screenshots/hyprland-cyberpunk-yellow.png) | ![Hyprland desktop](screenshots/hyprland-desktop.jpg) |
+
+| XFCE — terminal workspace | XFCE — panel and cava |
+|:---:|:---:|
+| ![XFCE terminal](screenshots/xfce-terminal.png) | ![XFCE workspace](screenshots/xfce-workspace.png) |
+
 ## Configuration map
 
 | **MODULE** | **FILE** | **PURPOSE** |
