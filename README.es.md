@@ -88,7 +88,7 @@ Para probar tmux de forma independiente, ejecuta `tmux -L ops-dotfiles-preview -
 
 ## Notas de Hyprland
 
-El árbol de Hyprland está por capas: `hyprland.lua` carga `functions`, monitores, entrada, gestos, autostart, colores y los módulos `conf.*`, y luego carga opcionalmente `custom.lua` al final para que las personalizaciones locales ganen. El cambio de tema lo gestionan los scripts de ML4W en [`ml4w/themes`](ml4w/themes) y el selector de Waybar en [`waybar/themeswitcher.sh`](waybar/themeswitcher.sh).
+El árbol de Hyprland está por capas: `hyprland.lua` carga `functions`, monitores, entrada, gestos, autostart, colores y los módulos `conf.*`, y luego carga opcionalmente `custom.lua` al final para que las personalizaciones locales ganen. El cambio de tema lo gestionan los scripts de temas de ML4W del autor (no incluidos en este repositorio) y el selector de Waybar en [`waybar/themeswitcher.sh`](waybar/themeswitcher.sh).
 
 - `hypr/conf/windows/*.lua` contiene las variantes de borde (1–4px, inverso, cristal, transparente, gamemode y el borde Cyberpunk Yellow).
 - `hypr/conf/decorations/*.lua` contiene redondeo, desenfoque y sombras.

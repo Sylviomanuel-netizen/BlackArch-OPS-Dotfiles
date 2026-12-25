@@ -73,7 +73,7 @@ To preview tmux independently from the checkout, run `tmux -L ops-dotfiles-previ
 
 ## Hyprland notes
 
-The Hyprland tree is layered: `hyprland.lua` requires `functions`, monitors, input, gestures, autostart, colours and the `conf.*` modules, then optionally loads `custom.lua` last so local overrides win. Theme switching is handled by the ML4W theme scripts under [`ml4w/themes`](ml4w/themes) and the Waybar theme switcher in [`waybar/themeswitcher.sh`](waybar/themeswitcher.sh).
+The Hyprland tree is layered: `hyprland.lua` requires `functions`, monitors, input, gestures, autostart, colours and the `conf.*` modules, then optionally loads `custom.lua` last so local overrides win. Theme switching is handled by the owner's ML4W theme scripts (not included in this repository) and the Waybar theme switcher in [`waybar/themeswitcher.sh`](waybar/themeswitcher.sh).
 
 - `hypr/conf/windows/*.lua` holds the border variants (1–4px, reverse, glass, transparent, gamemode, and the Cyberpunk Yellow border).
 - `hypr/conf/decorations/*.lua` holds rounding, blur and shadow variants.
